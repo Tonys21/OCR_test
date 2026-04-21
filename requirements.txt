@@ -1,0 +1,22 @@
+# Pipeline OCR médical on-premise
+# Testé Python 3.10+
+
+# Vision / ML
+torch>=2.1.0
+transformers>=4.40.0
+accelerate>=0.27.0
+safetensors>=0.4.0
+einops>=0.7.0
+timm>=0.9.0
+
+# Image processing
+opencv-python>=4.9.0
+scikit-image>=0.22.0
+Pillow>=10.0.0
+numpy>=1.24.0
+
+# Label Studio
+label-studio-sdk>=0.9.0
+
+# Utilitaires
+tqdm>=4.66.0
